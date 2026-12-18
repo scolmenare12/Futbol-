@@ -12,6 +12,7 @@
  El futbol consiste en un enfrentamiento entre dos equipos, de 11 jugadores cada uno 
 
 - Fin 
+
  Real Madrid mayor que Barcelona
 
 ## Composicion de equipos 
