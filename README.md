@@ -26,3 +26,4 @@ los equipos de futbol en el campo se pueden dividir en cuatro tipos, arqueros, d
 - Mediocampistas 
 
 - Delanteros 
+
