@@ -13,3 +13,5 @@ df["total"]= df["precio"]*df["cantidad"]
 print(df)
 
 print("primercommit a main relajado")
+
+print("segundo commit a main, probando git diff staged")
